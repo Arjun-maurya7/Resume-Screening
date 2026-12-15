@@ -41,8 +41,8 @@ welcome_message = """
   1. To set up, please add your OpenAI's API key. 🔑 
   2. Type in a job description query. 💬
 
-  Hint: The knowledge base of the LLM has been loaded with a pre-existing vectorstore of [resumes](https://github.com/Hungreeee/Resume-Screening-RAG-Pipeline/blob/main/data/main-data/synthetic-resumes.csv) to be used right away. 
-  In addition, you may also find example job descriptions to test [here](https://github.com/Hungreeee/Resume-Screening-RAG-Pipeline/blob/main/data/supplementary-data/job_title_des.csv).
+  Hint: The knowledge base of the LLM has been loaded with a pre-existing vectorstore of [resumes](https://github.com/Arjun-maurya7/Resume-Screening/blob/main/data/main-data/synthetic-resumes.csv) to be used right away. 
+  In addition, you may also find example job descriptions to test [here](https://github.com/Arjun-maurya7/Resume-Screening/blob/main/data/supplementary-data/job_title_des.csv).
 
   Please make sure to check the sidebar for more useful information. 💡
 """
@@ -73,7 +73,7 @@ info_message = """
 
   ### 4. How does the chatbot work? 
 
-  The Chatbot works a bit differently to the original structure proposed in the paper so that it is more usable in practical use cases.
+  The chatbot is designed to be practical and responsive for real-world recruitment workflows.
 
   For example, the system classifies the intent of every single user prompt to know whether it is appropriate to toggle RAG retrieval on/off. 
   The system also records the chat history and chooses to use it in certain cases, allowing users to ask follow-up questions or tasks on the retrieved resumes.
@@ -82,12 +82,12 @@ info_message = """
 about_message = """
   # About
 
-  This small program is a prototype designed out of pure interest as additional work for the author's Bachelor's thesis project. 
-  The aim of the project is to propose and prove the effectiveness of RAG-based models in resume screening, thus inspiring more research into this field.
+  I built this application as an end-to-end RAG-powered assistant for resume screening and candidate matching.
+  The goal of this project is to make candidate shortlisting faster, smarter, and more reliable than traditional keyword-based filtering.
 
-  The program is very much a work in progress. I really appreciate any contribution or feedback on [GitHub](https://github.com/Hungreeee/Resume-Screening-RAG-Pipeline).
+  If you have any suggestions, feedback, or contributions, feel free to reach out on [GitHub](https://github.com/Arjun-maurya7/Resume-Screening).
 
-  If you are interested, please don't hesitate to give me a star. ⭐
+  If you find this project useful, please consider giving it a star! ⭐
 """
 
 
@@ -254,7 +254,7 @@ with st.sidebar:
 
   with st.expander("📌 About"):
     st.markdown(about_message)
-    st.markdown("Made by [Hungreeee](https://github.com/Hungreeee)")
+    st.markdown("Built by [Arjun Maurya](https://github.com/Arjun-maurya7)")
 
 # Top status bar
 col1, col2, col3, col4 = st.columns(4)

@@ -14,7 +14,6 @@ FAISS_PATH = os.getenv("FAISS_PATH")
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL")
 RAG_K_THRESHOLD = 5
 LLM_MODEL = "gpt-35-turbo"
-CUSTOMED_ENDPOINT = "https://aalto-openai-apigw.azure-api.net"
 
 
 class ChatBot():
